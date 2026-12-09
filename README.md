@@ -26,69 +26,69 @@
 3. n0s4n1ty 1 - *Web Exploitation*
 4. head-dump - *Web Exploitation*
 5. hashcrack - *Cryptography*
-6Flag Hunters - *Reverse Engineering*
-7FANTASY CTF - *General Skills*
-8Cookie Monster Secret Recipe - *Web Exploitation*
-9Rust fixme 1 - *General Skills**
-10Rust fixme 2 - *General Skills**
-11RED - *Forensics*
-12Ph4nt0m 1ntrud3r - *Forensics*
+6. Flag Hunters - *Reverse Engineering*
+7. FANTASY CTF - *General Skills*
+8. Cookie Monster Secret Recipe - *Web Exploitation*
+9. Rust fixme 1 - *General Skills**
+10. Rust fixme 2 - *General Skills**
+11. RED - *Forensics*
+12. Ph4nt0m 1ntrud3r - *Forensics*
 
 ## **Event Name** - picoCTF 2024
 **Challenge Name** - ***Category***
-1Verify - *Forensics*
-2Scan Surprise - *Forensics*
-3Binary Search - *General Skills*
-4heap 0 - *Binary Exploitation*
-5format string 0 - *Binary Exploitation*
-6WebDecode - *Web Exploitation*
-7Unminify - *Web Exploitation*
-8Time Machine - *General Skills*
-9Super SSH - *General Skills*
-10Secret of the Polyglot - *Forensics*
-11IntroToBurp - *Web Exploitation*
-12interencdec - *Cryptography*
-13endianness - *General Skills*
-14Commitment Issues - *General Skills*
-15Collaborative Development - *General Skills*
-16CanYouSee - *Forensics*
-17Bookmarklet - *Web Exploitation*
-18Blame Game - *General Skills*
-19binhexa - *General Skills*
+1. Verify - *Forensics*
+2. Scan Surprise - *Forensics*
+3. Binary Search - *General Skills*
+4. heap 0 - *Binary Exploitation*
+5. format string 0 - *Binary Exploitation*
+6. WebDecode - *Web Exploitation*
+7. Unminify - *Web Exploitation*
+8. Time Machine - *General Skills*
+9. Super SSH - *General Skills*
+10. Secret of the Polyglot - *Forensics*
+11. IntroToBurp - *Web Exploitation*
+12. interencdec - *Cryptography*
+13. endianness - *General Skills*
+14. Commitment Issues - *General Skills*
+15. Collaborative Development - *General Skills*
+16. CanYouSee - *Forensics*
+17. Bookmarklet - *Web Exploitation*
+18. Blame Game - *General Skills*
+19. binhexa - *General Skills*
 
 ## **Event Name** - picoCTF 2023
 **Challenge Name** - ***Category***
-1repetitions - *General Skills*
+1. repetitions - *General Skills*
 
 ## **Event Name** - picoCTF 2022
 **Challenge Name** - ***Category***
-1Local Authority - *Web Exploitation*
-2Inspect HTML - *Web Exploitation*
-3Includes - *Web Exploitation*
+1. Local Authority - *Web Exploitation*
+2. Inspect HTML - *Web Exploitation*
+3. Includes - *Web Exploitation*
 
 ## **Event Name** - picoMini 2022 
 **Challenge Name** - ***Category***
-1runme.py - *General Skills*
-2PW Crack 1 - *General Skills*
-3PW Crack 2 - *General Skills*
-4HashingJobApp - *General Skills*
-5Glitch Cat - *General Skills*
-6fixme1.py - *General Skills*
-7fixme2.py - *General Skills*
-8convertme.py - *General Skills*
-9Codebook - *General Skills*
+1. runme.py - *General Skills*
+2. PW Crack 1 - *General Skills*
+3. PW Crack 2 - *General Skills*
+4. HashingJobApp - *General Skills*
+5. Glitch Cat - *General Skills*
+6. fixme1.py - *General Skills*
+7. fixme2.py - *General Skills*
+8. convertme.py - *General Skills*
+9. Codebook - *General Skills*
 
 ## **Event Name** - picoCTF 2021
 **Challenge Name** - ***Category***
-1Magikarp Ground Mission - *General Skills*
-2information - *Forensics*
-3Tab, Tab, Attack - *General Skills*
-4Cookies - *Web Exploitation*
-5Wave a flag - *General Skills*
-6Static ain't always noise - *General Skills*
-7Scavenger Hunt - *Web Exploitation*
-8Nice netcat... - *General Skills*
-9Obedient Cat - *General Skills*
-10Mod 26 - *Cryptography*
-11GET aHEAD - *Web Exploitation*
-12Transformation - *Reverse Engineering*
+1. Magikarp Ground Mission - *General Skills*
+2. information - *Forensics*
+3. Tab, Tab, Attack - *General Skills*
+4. Cookies - *Web Exploitation*
+5. Wave a flag - *General Skills*
+6. Static ain't always noise - *General Skills*
+7. Scavenger Hunt - *Web Exploitation*
+8. Nice netcat... - *General Skills*
+9. Obedient Cat - *General Skills*
+10. Mod 26 - *Cryptography*
+11. GET aHEAD - *Web Exploitation*
+12. Transformation - *Reverse Engineering*
