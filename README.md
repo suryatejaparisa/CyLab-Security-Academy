@@ -1,8 +1,8 @@
 # CyLab-Security-Academy
-#CTF's from the CyLab Security Academy
+# CTF's from the CyLab Security Academy
 
 ## Challenges Solved
-**Event Name** - picoCTF 2026 
+## **Event Name** - picoCTF 2026 
 **Challenge Name** - ***Category***
 1. Undo - *General Skills*
 2. MY GIT - *General Skills*
