@@ -21,11 +21,11 @@
 
 ## **Event Name** - picoCTF 2025 
 **Challenge Name** - ***Category***
-1SSTI1 - *Web Exploitation*
-2PIE TIME - *Binary Exploitation*
-3n0s4n1ty 1 - *Web Exploitation*
-4head-dump - *Web Exploitation*
-5hashcrack - *Cryptography*
+1. 1SSTI1 - *Web Exploitation*
+2. PIE TIME - *Binary Exploitation*
+3. n0s4n1ty 1 - *Web Exploitation*
+4. head-dump - *Web Exploitation*
+5. hashcrack - *Cryptography*
 6Flag Hunters - *Reverse Engineering*
 7FANTASY CTF - *General Skills*
 8Cookie Monster Secret Recipe - *Web Exploitation*
