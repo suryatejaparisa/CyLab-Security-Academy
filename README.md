@@ -28,8 +28,8 @@
 6. Flag Hunters - *Reverse Engineering*
 7. FANTASY CTF - *General Skills*
 8. Cookie Monster Secret Recipe - *Web Exploitation*
-9. Rust fixme 1 - *General Skills**
-10. Rust fixme 2 - *General Skills**
+9. Rust fixme 1 - *General Skills*
+10. Rust fixme 2 - *General Skills*
 11. RED - *Forensics*
 12. Ph4nt0m 1ntrud3r - *Forensics*
 
