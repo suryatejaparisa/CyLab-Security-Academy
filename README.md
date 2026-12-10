@@ -1,5 +1,4 @@
-# CyLab-Security-Academy
-# CTF's from the CyLab Security Academy
+# CTF's From The CyLab-Security-Academy
 
 ## Challenges Solved
 ## **Event Name** - picoCTF 2026 
