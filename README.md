@@ -20,7 +20,7 @@
 
 ## **Event Name** - picoCTF 2025 
 **Challenge Name** - ***Category***
-1. 1SSTI1 - *Web Exploitation*
+1. SSTI1 - *Web Exploitation*
 2. PIE TIME - *Binary Exploitation*
 3. n0s4n1ty 1 - *Web Exploitation*
 4. head-dump - *Web Exploitation*
