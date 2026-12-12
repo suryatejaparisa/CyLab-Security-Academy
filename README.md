@@ -59,6 +59,10 @@
 **Challenge Name** - ***Category***
 1. repetitions - *General Skills*
 
+**Challenge Name** - ***Category***
+1. VNE - *Binary Exploitation*
+
+
 ## **Event Name** - picoCTF 2022
 **Challenge Name** - ***Category***
 1. Local Authority - *Web Exploitation*
