@@ -56,11 +56,12 @@
 19. binhexa - *General Skills*
 
 ## **Event Name** - picoCTF 2023
-**Difficulty** - **Easy**\
+### **Difficulty** - **Easy**
 **Challenge Name** - ***Category***
 1. repetitions - *General Skills*
 
-**Difficulty** - **Medium**\
+
+### **Difficulty** - **Medium**
 **Challenge Name** - ***Category***
 1. VNE - *Binary Exploitation*
 2. Virtual Machine 0 - *Reverse Engineering*
