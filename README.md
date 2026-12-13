@@ -55,10 +55,12 @@
 18. Blame Game - *General Skills*
 19. binhexa - *General Skills*
 
+## Difficulty - Easy
 ## **Event Name** - picoCTF 2023
 **Challenge Name** - ***Category***
 1. repetitions - *General Skills*
 
+## Difficulty - Medium
 **Challenge Name** - ***Category***
 1. VNE - *Binary Exploitation*
 
