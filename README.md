@@ -66,7 +66,7 @@
 1. VNE - *Binary Exploitation*
 2. Virtual Machine 0 - *Reverse Engineering*
 3. useless - *General Skills*
-4. 
+4. two-sum - *Binary Exploitation*
 
 ## **Event Name** - picoCTF 2022
 **Challenge Name** - ***Category***
