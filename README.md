@@ -67,6 +67,7 @@
 2. Virtual Machine 0 - *Reverse Engineering*
 3. useless - *General Skills*
 4. two-sum - *Binary Exploitation*
+5. timer - *Reverse Engineering*
 
 ## **Event Name** - picoCTF 2022
 **Challenge Name** - ***Category***
