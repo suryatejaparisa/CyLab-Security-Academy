@@ -70,6 +70,7 @@
 5. timer - *Reverse Engineering*
 6. Specialer - *General Skills*
 7. Special - *General Skills*
+8. SOAP - *Web Exploitation*
 
 ## **Event Name** - picoCTF 2022
 **Challenge Name** - ***Category***
