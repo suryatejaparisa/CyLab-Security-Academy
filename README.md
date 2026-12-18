@@ -71,6 +71,8 @@
 6. Specialer - *General Skills*
 7. Special - *General Skills*
 8. SOAP - *Web Exploitation*
+9. Safe Opener 2 - *Reverse Engineering*
+10. rotation - *Cryptography*
 
 ## **Event Name** - picoCTF 2022
 **Challenge Name** - ***Category***
